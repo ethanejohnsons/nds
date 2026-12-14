@@ -1,0 +1,23 @@
+# Build outputs & intermediate artifacts
+build/
+**/build/
+*.elf
+*.map
+*.dump
+*.o
+*.d
+compile_commands.json
+
+# Duplicate compiled ROMs inside source folders (canonical ROMs live in dist/)
+rom*/*.nds
+
+# Raw downloaded datasets & full-precision source checkpoints (reproducible via scripts/)
+scripts/quickdraw/
+scripts/ss5m/
+scripts/stories15M.bin
+scripts/stories260K.bin
+scripts/tok512.bin
+scripts/tokenizer32k.bin
+
+# Legacy unused v1 260K LLM data
+rom2_tiny_llm/data/
